@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#181b1f">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>Биохимия — тренажёры и конспект</title>
+<style>
+:root{
+  --bg:#181b1f;
+  --panel:#232830;
+  --panel-hover:#2a323d;
+  --text:#eef3f8;
+  --muted:#a7b2bf;
+  --line:#3c4652;
+  --accent:#9ccbe6;
+  --accent-strong:#6fa8c9;
+}
+*{box-sizing:border-box}
+html{min-height:100%;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{
+  margin:0;
+  min-height:100vh;
+  background:radial-gradient(ellipse at 20% 0%,#2a3641 0,transparent 44%),var(--bg);
+  color:var(--text);
+  font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  -webkit-tap-highlight-color:transparent;
+}
+.wrap{max-width:960px;margin:0 auto;padding:42px 22px 60px}
+
+/* ---------- шапка ---------- */
+.top{display:flex;align-items:center;gap:14px;margin-bottom:8px}
+.logo svg{width:34px;height:34px;display:block}
+.logo{
+  width:54px;height:54px;border-radius:16px;flex:0 0 auto;
+  background:linear-gradient(135deg,#a9d4ea,#6f9fbd);
+  display:grid;place-items:center;color:#1a2028;font-size:26px;font-weight:900;
+}
+h1{margin:0;font-size:clamp(24px,4vw,34px);line-height:1.15}
+.subtitle{margin:5px 0 0;color:var(--muted);font-size:14px}
+
+/* ---------- сводка ---------- */
+.summary{
+  display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 30px;
+}
+.summary span{
+  padding:7px 12px;border:1px solid var(--line);border-radius:999px;
+  background:#20262d;color:var(--muted);font-size:13px;
+}
+.summary b{color:var(--accent);font-weight:800}
+
+/* ---------- список тренажёров ---------- */
+.section-title{
+  margin:0 0 14px;color:var(--muted);font-size:12px;font-weight:800;
+  letter-spacing:.1em;text-transform:uppercase;
+}
+.list{display:grid;gap:14px}
+
+.card{
+  display:block;padding:22px 24px;border:1px solid var(--line);border-radius:18px;
+  background:rgba(35,40,48,.92);color:var(--text);text-decoration:none;
+  transition:border-color .15s,transform .15s,background .15s,box-shadow .15s;
+}
+.card:hover,.card:focus-visible{
+  border-color:var(--accent);
+  background:var(--panel-hover);
+  transform:translateY(-2px);
+  box-shadow:0 10px 28px #10141a66;
+  outline:none;
+}
+.card h2{margin:0 0 7px;font-size:20px;line-height:1.25;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.card p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.6}
+
+.tag{
+  display:inline-block;margin-bottom:11px;padding:3px 9px;
+  border:1px solid #4d7f9b;border-radius:999px;color:var(--accent);
+  font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
+}
+.tag.new{border-color:#6f9f8b;color:#a6e3c9}
+.tag.upd{border-color:#7f8f5f;color:#dfe6a8}
+
+/* метрики */
+.meta{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px}
+.meta i{
+  font-style:normal;padding:4px 10px;border-radius:999px;
+  background:#20262d;border:1px solid #39434f;color:#cfd9e4;font-size:12.5px;
+}
+.meta i b{color:#eef3f8;font-weight:800}
+
+.arrow{
+  margin-left:auto;color:var(--accent);font-weight:800;
+  transition:transform .15s;
+}
+.card:hover .arrow{transform:translateX(4px)}
+
+/* ---------- заметка ---------- */
+.note{
+  margin-top:26px;padding:16px 18px;border:1px solid #3a4a45;border-radius:14px;
+  background:#1d2622;color:#cfe0d8;font-size:13.8px;line-height:1.65;
+}
+.note b{color:#a6e3c9}
+
+.footer{margin-top:34px;color:#7f8b98;font-size:12px;text-align:center;line-height:1.7}
+
+.backlink{
+  display:inline-flex;align-items:center;gap:7px;margin-bottom:18px;
+  padding:6px 12px;border:1px solid var(--line);border-radius:999px;
+  background:#1e242b;color:var(--muted);font-size:13px;text-decoration:none;
+  transition:border-color .15s,color .15s,background .15s;
+}
+.backlink:hover,.backlink:focus-visible{border-color:var(--accent);color:var(--accent);background:#222a32;outline:none}
+
+@media(max-width:600px){
+  .wrap{padding:26px 14px 40px}
+  .top{align-items:flex-start}
+  .logo{width:46px;height:46px;font-size:22px;border-radius:14px}
+  .summary{margin:16px 0 24px}
+  .summary span{font-size:12.5px;padding:6px 10px}
+  .card{padding:18px}
+  .card h2{font-size:18px}
+  .arrow{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="backlink" href="../index.html">← Все разделы</a>
+  <header class="top">
+    <div class="logo"><svg viewBox="0 0 24 24" width="34px" height="34px" aria-hidden="true" focusable="false" fill="none" stroke="#1a2028" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.4 4.2h5.2M10.4 4.2v4.6L6.6 16.4A3 3 0 0 0 9.3 20.4h5.4a3 3 0 0 0 2.7-4L13.6 8.8V4.2"/><path d="M7.9 14.6h8.2"/><path d="M10.4 17.4h1.2M13.2 16.4h1.2"/></svg></div>
+    <div>
+      <h1>Биохимия</h1>
+      <p class="subtitle">Тренажёры и конспект</p>
+    </div>
+  </header>
+
+  <div class="summary">
+    <span><b>3</b> тренажёра</span>
+    <span><b>407</b> вопросов с ответами</span>
+    <span><b>1042</b> тестовых задания</span>
+    <span><b>37</b> тем конспекта</span>
+    <span>Прогресс сохраняется в браузере</span>
+  </div>
+
+  <main>
+    <h2 class="section-title">Готовые тренажёры</h2>
+    <div class="list">
+
+      <a class="card" href="Готовые/Биохимия_Углеводы_FV1.30.html">
+        <span class="tag upd">Обновлено</span>
+        <h2>Биохимия / Углеводы <span class="arrow">→</span></h2>
+        <p>37 экзаменационных вопросов с подробными ответами, конспект по 13 темам и раздел «Тест» на 369 заданий. После проверки ответа под вариантами появляется пояснение: почему он верен, чем плох выбранный неверный вариант и что запомнить.</p>
+        <div class="meta">
+          <i><b>37</b> вопросов</i>
+          <i><b>13</b> тем конспекта</i>
+          <i><b>369</b> заданий</i>
+          <i>пояснение к каждому ответу</i>
+        </div>
+      </a>
+
+      <a class="card" href="Готовые/Биохимия_Липиды_FV1.30.html">
+        <span class="tag upd">Обновлено</span>
+        <h2>Биохимия / Липиды <span class="arrow">→</span></h2>
+        <p>55 вопросов с подробными ответами и 25 схемами, конспект по 13 темам и раздел «Тест» — 358 заданий КК №4 с картинками-формулами, заданиями с несколькими правильными ответами и разбором причины ошибки.</p>
+        <div class="meta">
+          <i><b>55</b> вопросов</i>
+          <i><b>13</b> тем конспекта</i>
+          <i><b>358</b> заданий</i>
+          <i>картинки-формулы</i>
+        </div>
+      </a>
+
+      <a class="card" href="Готовые/Биохимия_ДетскийВозраст_FV1.30.html">
+        <span class="tag new">Новое</span>
+        <h2>Биохимия детского возраста <span class="arrow">→</span></h2>
+        <p>Элективный курс для педиатрического факультета: 315 тестовых вопросов с разбором каждого ответа и конспект по 11 темам — от периодов детства и ферментов крови до липидов новорождённых и фенилкетонурии.</p>
+        <div class="meta">
+          <i><b>315</b> заданий</i>
+          <i><b>11</b> тем</i>
+          <i>конспект с поиском</i>
+          <i>печать в PDF</i>
+        </div>
+      </a>
+
+    </div>
+
+    <div class="note">
+      <b>Как пользоваться.</b> Откройте нужный тренажёр — он работает без интернета, прямо из файла.
+      Сначала открывается «Конспект»: краткая теория по темам, поиск и переход к любому вопросу; конспект
+      печатается в PDF целиком. Дальше — «Вопросы» с экзаменационными билетами и полными ответами и «Тест»:
+      выбирайте вариант и нажимайте «Проверить ответ» — верные варианты подсветятся, а ниже появится пояснение,
+      почему ответ верен или почему выбранный вариант не подходит. Ошибки попадают в «Только повторение».
+      Прогресс хранится в браузере на этом устройстве, поэтому у каждого тренажёра он свой.
+      Кнопка «Сбросить прогресс» возвращает всё к началу.
+    </div>
+  </main>
+
+  <footer class="footer">
+    АУЕ «ШСВ УГМУ БИОХИМИЯ»
+  </footer>
+</div>
+</body>
+</html>

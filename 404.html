@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#181b1f">
+<title>Страница не найдена — тренажёры «Биохимия и анатомия»</title>
+<style>
+:root{--bg:#181b1f;--panel:#232830;--text:#eef3f8;--muted:#a7b2bf;--line:#3c4652;--accent:#9ccbe6}
+*{box-sizing:border-box}
+body{
+  margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;
+  background:radial-gradient(ellipse at 20% 0%,#2c3a46 0,transparent 46%),var(--bg);
+  color:var(--text);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+.box{
+  max-width:520px;width:100%;text-align:center;padding:36px 28px;
+  border:1px solid var(--line);border-radius:22px;background:rgba(35,40,48,.94);
+}
+.icon{
+  width:56px;height:56px;margin:0 auto 18px;border-radius:16px;
+  background:#1c2229;border:1px solid #45525f;display:grid;place-items:center;color:var(--accent);
+}
+.icon svg{width:30px;height:30px;display:block}
+h1{margin:0 0 10px;font-size:24px;line-height:1.25}
+p{margin:0 0 22px;color:var(--muted);font-size:14.5px}
+a.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;
+  background:#eceff2;color:#2d3740;border:1px solid #c8d0d8;text-decoration:none;font-weight:700;font-size:14px;
+}
+a.btn:hover{border-color:#7893aa}
+.footer{margin-top:26px;color:#7f8b98;font-size:12px}
+</style>
+</head>
+<body>
+  <div class="box">
+    <div class="icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="8.5"/>
+        <path d="M9.2 9.2 14.8 14.8M14.8 9.2 9.2 14.8"/>
+      </svg>
+    </div>
+    <h1>Такой страницы нет</h1>
+    <p>Возможно, ссылка устарела или в адресе опечатка. Вернитесь на главную — там два раздела:
+      биохимия и анатомия.</p>
+    <a class="btn" id="home" href="/">← На главную</a>
+    <div class="footer">АУЕ «ШСВ УГМУ»</div>
+  </div>
+  <script>
+    // GitHub Pages отдаёт 404.html из корня репозитория; вычисляем корень сайта,
+    // чтобы ссылка работала и для project-pages (/repo/…), и для user-pages (/).
+    (function () {
+      var seg = location.pathname.split('/').filter(Boolean);
+      var root = seg.length ? '/' + seg[0] + '/' : '/';
+      document.getElementById('home').setAttribute('href', root);
+      var l = document.createElement('link');
+      l.rel = 'icon'; l.type = 'image/svg+xml'; l.href = root + 'favicon.svg';
+      document.head.appendChild(l);
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#181b1f">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>Анатомия — тренажёры и конспект</title>
+<meta name="description" content="Три тренажёра по анатомии человека: опорно-двигательный аппарат, спланхнология с ССС и лимфой, нервная система и органы чувств. Ответы на экзаменационные вопросы, конспект по темам и тестовые задания.">
+<style>
+:root{
+  --bg:#181b1f;
+  --panel:#232830;
+  --panel-hover:#2a323d;
+  --text:#eef3f8;
+  --muted:#a7b2bf;
+  --line:#3c4652;
+  --accent:#9ccbe6;
+  --accent-strong:#6fa8c9;
+  --good:#8ecfae;
+}
+*{box-sizing:border-box}
+html{min-height:100%;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{
+  margin:0;
+  min-height:100vh;
+  background:radial-gradient(ellipse at 18% 0%,#2a3641 0,transparent 46%),var(--bg);
+  color:var(--text);
+  font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  -webkit-tap-highlight-color:transparent;
+}
+.wrap{max-width:1000px;margin:0 auto;padding:44px 22px 64px}
+
+/* ---------- шапка ---------- */
+.top{display:flex;align-items:center;gap:15px;margin-bottom:10px}
+.logo{
+  position:relative;
+  width:56px;height:56px;border-radius:17px;flex:0 0 auto;
+  background:linear-gradient(135deg,#a9d4ea,#6f9fbd);
+  display:grid;place-items:center;color:#1a2028;
+}
+.logo svg{width:36px;height:36px;display:block}
+.logo-letter{
+  position:absolute;left:0;right:0;top:50%;transform:translateY(-52%);
+  text-align:center;font-size:13px;font-weight:900;color:#1a2028;letter-spacing:.02em;
+}
+h1{margin:0;font-size:clamp(24px,4vw,34px);line-height:1.15}
+.subtitle{margin:5px 0 0;color:var(--muted);font-size:14px}
+
+/* ---------- сводка ---------- */
+.summary{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 32px}
+.summary span{
+  padding:7px 12px;border:1px solid var(--line);border-radius:999px;
+  background:#20262d;color:var(--muted);font-size:13px;
+}
+.summary b{color:var(--accent);font-weight:800}
+
+/* ---------- заголовок секции ---------- */
+.section-title{
+  margin:0 0 14px;color:var(--muted);font-size:12px;font-weight:800;
+  letter-spacing:.1em;text-transform:uppercase;
+}
+
+/* ---------- карточки тренажёров ---------- */
+.list{display:grid;gap:14px}
+
+.card{
+  position:relative;display:block;padding:22px 24px 22px 76px;
+  border:1px solid var(--line);border-radius:18px;
+  background:rgba(35,40,48,.92);color:var(--text);text-decoration:none;
+  transition:border-color .15s,transform .15s,background .15s,box-shadow .15s;
+}
+.card:hover,.card:focus-visible{
+  border-color:var(--accent);
+  background:var(--panel-hover);
+  transform:translateY(-2px);
+  box-shadow:0 12px 30px #10141a66;
+  outline:none;
+}
+.card-icon{
+  position:absolute;left:22px;top:24px;width:38px;height:38px;
+  border-radius:12px;border:1px solid #45525f;background:#1c2229;
+  display:grid;place-items:center;color:var(--accent);
+}
+.card-icon svg{width:22px;height:22px;display:block}
+.card:hover .card-icon{border-color:#5f8aa3;color:#c4e2f2}
+
+.card-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:7px}
+.card h2{margin:0;font-size:20px;line-height:1.25}
+.card p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.62}
+
+.tag{
+  display:inline-block;padding:3px 9px;
+  border:1px solid #4d7f9b;border-radius:999px;color:var(--accent);
+  font-size:11px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;
+}
+.tag.new{border-color:#6f9f8b;color:#a6e3c9}
+
+/* метрики */
+.meta{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px}
+.meta i{
+  font-style:normal;padding:4px 10px;border-radius:999px;
+  background:#20262d;border:1px solid #39434f;color:#cfd9e4;font-size:12.5px;
+}
+.meta i b{color:#eef3f8;font-weight:800}
+
+.arrow{
+  margin-left:auto;color:var(--accent);font-weight:800;font-size:18px;
+  transition:transform .15s;
+}
+.card:hover .arrow{transform:translateX(4px)}
+
+/* ---------- режимы ---------- */
+.modes{
+  margin-top:30px;display:grid;gap:12px;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+}
+.mode{
+  padding:16px 18px;border:1px solid #39434f;border-radius:14px;
+  background:#1e242b;
+}
+.mode b{display:block;color:#dceaf3;font-size:14.5px;margin-bottom:5px}
+.mode span{display:block;color:var(--muted);font-size:13px;line-height:1.55}
+
+/* ---------- заметка ---------- */
+.note{
+  margin-top:22px;padding:16px 18px;border:1px solid #3a4a45;border-radius:14px;
+  background:#1d2622;color:#cfe0d8;font-size:13.8px;line-height:1.65;
+}
+.note b{color:#a6e3c9}
+
+.footer{margin-top:34px;color:#7f8b98;font-size:12px;text-align:center;line-height:1.7}
+
+.backlink{
+  display:inline-flex;align-items:center;gap:7px;margin-bottom:18px;
+  padding:6px 12px;border:1px solid var(--line);border-radius:999px;
+  background:#1e242b;color:var(--muted);font-size:13px;text-decoration:none;
+  transition:border-color .15s,color .15s,background .15s;
+}
+.backlink:hover,.backlink:focus-visible{border-color:var(--accent);color:var(--accent);background:#222a32;outline:none}
+
+@media(max-width:760px){
+  .modes{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  .wrap{padding:26px 14px 40px}
+  .top{align-items:flex-start}
+  .logo{width:46px;height:46px;font-size:22px;border-radius:14px}
+  .logo svg{width:28px;height:28px}
+  .summary{margin:16px 0 24px}
+  .summary span{font-size:12.5px;padding:6px 10px}
+  .card{padding:18px 18px 18px 18px}
+  .card-icon{position:static;margin-bottom:12px;width:34px;height:34px}
+  .card h2{font-size:18px}
+  .arrow{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="backlink" href="../index.html">← Все разделы</a>
+  <header class="top">
+    <div class="logo" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="36px" height="36px" aria-hidden="true" focusable="false" fill="none" stroke="#1a2028" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.9" r="2.3"/><path d="M12 7.4v6.2"/><path d="M8.2 9.6h7.6"/><path d="M12 13.6 9.3 20.8M12 13.6l2.7 7.2"/></svg>
+    </div>
+    <div>
+      <h1>Анатомия человека</h1>
+      <p class="subtitle">Тренажёры и конспект по трём разделам курса</p>
+    </div>
+  </header>
+
+  <div class="summary">
+    <span><b>3</b> тренажёра</span>
+    <span><b>99</b> вопросов с ответами</span>
+    <span><b>534</b> тестовых задания</span>
+    <span><b>24</b> темы конспекта</span>
+    <span>Прогресс сохраняется в браузере</span>
+  </div>
+
+  <main>
+    <h2 class="section-title">Разделы курса</h2>
+    <div class="list">
+
+      <a class="card" href="Анатомия_ОДА_FV1.0.html">
+        <span class="card-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3v18"/>
+            <path d="M8 6h8M8 10h8M8 14h8M8 18h8"/>
+          </svg>
+        </span>
+        <div class="card-head">
+          <span class="tag">Раздел 1</span>
+          <h2>Опорно-двигательный аппарат <span class="arrow">→</span></h2>
+        </div>
+        <p>27 экзаменационных вопросов с подробными ответами: глазница, ямки и основание черепа, височная кость, позвонки, все крупные суставы, мышцы и фасции от головы до стопы. Конспект по 8 темам и 157 тестовых заданий с разбором каждого ответа.</p>
+        <div class="meta">
+          <i><b>27</b> вопросов</i>
+          <i><b>8</b> тем конспекта</i>
+          <i><b>157</b> заданий</i>
+          <i>мышцы и суставы</i>
+        </div>
+      </a>
+
+      <a class="card" href="Анатомия_Спланхнология_ССС_Лимфа_FV1.0.html">
+        <span class="card-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 20.5S4.5 15.6 4.5 10.3A4.3 4.3 0 0 1 12 7.1a4.3 4.3 0 0 1 7.5 3.2c0 5.3-7.5 10.2-7.5 10.2z"/>
+            <path d="M7.5 11.5h3l1.2-2.4 1.6 4.4 1.2-2h2.5"/>
+          </svg>
+        </span>
+        <div class="card-head">
+          <span class="tag">Раздел 2</span>
+          <h2>Спланхнология · ССС · Лимфа <span class="arrow">→</span></h2>
+        </div>
+        <p>42 вопроса: пищеварительная, дыхательная, мочевая и половая системы, сердце и круги кровообращения, магистральные сосуды, венозные анастомозы и лимфатическая система. Конспект по 8 темам и 220 тестовых заданий.</p>
+        <div class="meta">
+          <i><b>42</b> вопроса</i>
+          <i><b>8</b> тем конспекта</i>
+          <i><b>220</b> заданий</i>
+          <i>внутренние органы и сосуды</i>
+        </div>
+      </a>
+
+      <a class="card" href="Анатомия_Нервная_система_Органы_чувств_FV1.0.html">
+        <span class="card-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9.5 4.6c-2.6 0-4.7 2-4.7 4.6 0 .6.1 1.2.3 1.7-1 .8-1.6 2-1.6 3.3 0 2.4 1.9 4.3 4.3 4.3.3 0 .6 0 .9-.1.6 1.7 2.2 2.9 4.1 2.9"/><path d="M14.5 4.6c2.6 0 4.7 2 4.7 4.6 0 .6-.1 1.2-.3 1.7 1 .8 1.6 2 1.6 3.3 0 2.4-1.9 4.3-4.3 4.3-.3 0-.6 0-.9-.1-.6 1.7-2.2 2.9-4.1 2.9"/><path d="M12 4.6v15.4"/><path d="M9.2 8.5c1.1.2 1.9 1.2 1.9 2.4M8.9 13.6c1.1.2 1.9 1.2 1.9 2.4M14.8 8.5c-1.1.2-1.9 1.2-1.9 2.4M15.1 13.6c-1.1.2-1.9 1.2-1.9 2.4"/>
+          </svg>
+        </span>
+        <div class="card-head">
+          <span class="tag">Раздел 3</span>
+          <h2>Нервная система · Органы чувств <span class="arrow">→</span></h2>
+        </div>
+        <p>30 вопросов: обоняние, вкус, зрение, слух и равновесие, черепные нервы, спинной и головной мозг, проводящие пути, вегетативная нервная система и сплетения. Конспект по 8 темам и 157 тестовых заданий.</p>
+        <div class="meta">
+          <i><b>30</b> вопросов</i>
+          <i><b>8</b> тем конспекта</i>
+          <i><b>157</b> заданий</i>
+          <i>ЧМН и проводящие пути</i>
+        </div>
+      </a>
+
+    </div>
+
+    <div class="modes">
+      <div class="mode">
+        <b>Конспект</b>
+        <span>Краткая теория по темам с поиском, кнопками-ярлыками и списком экзаменационных вопросов. Печатается в PDF целиком.</span>
+      </div>
+      <div class="mode">
+        <b>Вопросы</b>
+        <span>Полные ответы на билеты: разделы, списки, карточки определений и сводная таблица для повторения.</span>
+      </div>
+      <div class="mode">
+        <b>Тест</b>
+        <span>Задания с одним или несколькими верными вариантами. После проверки — пояснение, почему ответ верен, и подсказки для запоминания.</span>
+      </div>
+    </div>
+
+    <div class="note">
+      <b>Как пользоваться.</b> Откройте нужный раздел — тренажёр работает без интернета, прямо из файла.
+      Сначала открывается «Конспект»: теория по темам, поиск и переход к любому вопросу. Дальше — «Вопросы»
+      с экзаменационными билетами и «Тест»: выберите вариант и нажмите «Проверить ответ» — верные варианты
+      подсветятся, а ниже появится разбор. Ошибки попадают в «Только повторение», а прогресс хранится
+      в браузере на этом устройстве: у каждого раздела он свой. Кнопка «Сбросить прогресс» возвращает всё к началу.
+    </div>
+  </main>
+
+  <footer class="footer">
+    Разделы 1–3 · ответы к экзаменационным вопросам<br>
+    <strong>АУЕ «ШСВ УГМУ»</strong>
+  </footer>
+</div>
+</body>
+</html>
