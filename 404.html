@@ -1,62 +1,230 @@
 <!doctype html>
-<html lang="ru">
-<head>
+<html lang="ru"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#181b1f">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="author" content="ШСВ / VelickyShut">
+<meta name="generator" content="MED-SEAL v1">
 <title>Страница не найдена — тренажёры «Биохимия и анатомия»</title>
+
+<!--
+  © ШСВ / VelickyShut. Все права защищены.
+  Файл запечатан MED-SEAL v1: содержимое зашифровано (AES-256-GCM) и сжато.
+  Исходный код здесь не читается — он расшифровывается только в памяти браузера.
+  id: 4c9d4d1732c97ef158393d5f952d7021 · сборка: 2026-12-12 · sha256: 2702f5bb9e2b1efcd14e04af39ef88f0d6e50f68079fedb51db3682686c87e2b
+-->
 <style>
-:root{--bg:#181b1f;--panel:#232830;--text:#eef3f8;--muted:#a7b2bf;--line:#3c4652;--accent:#9ccbe6}
-*{box-sizing:border-box}
-body{
-  margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;
-  background:radial-gradient(ellipse at 20% 0%,#2c3a46 0,transparent 46%),var(--bg);
-  color:var(--text);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
-}
-.box{
-  max-width:520px;width:100%;text-align:center;padding:36px 28px;
-  border:1px solid var(--line);border-radius:22px;background:rgba(35,40,48,.94);
-}
-.icon{
-  width:56px;height:56px;margin:0 auto 18px;border-radius:16px;
-  background:#1c2229;border:1px solid #45525f;display:grid;place-items:center;color:var(--accent);
-}
-.icon svg{width:30px;height:30px;display:block}
-h1{margin:0 0 10px;font-size:24px;line-height:1.25}
-p{margin:0 0 22px;color:var(--muted);font-size:14.5px}
-a.btn{
-  display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;
-  background:#eceff2;color:#2d3740;border:1px solid #c8d0d8;text-decoration:none;font-weight:700;font-size:14px;
-}
-a.btn:hover{border-color:#7893aa}
-.footer{margin-top:26px;color:#7f8b98;font-size:12px}
+:root{color-scheme:dark}
+html,body{margin:0;height:100%}
+body{background:radial-gradient(ellipse at 20% 0%,#1a2850 0,transparent 42%),#0b1020;
+color:#edf2ff;font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+display:grid;place-items:center}
+#medseal{display:grid;place-items:center;gap:14px;padding:24px;text-align:center;min-height:100%}
+.medseal-spin{width:34px;height:34px;border-radius:50%;border:3px solid #293653;border-top-color:#8b9cff;
+animation:medseal-spin .8s linear infinite}
+@keyframes medseal-spin{to{transform:rotate(360deg)}}
+.medseal-title{font-weight:700;font-size:15px;color:#9aa8c4;letter-spacing:.02em}
+.medseal-sub{font-size:12px;color:#71809f;max-width:420px}
+.medseal-error{max-width:560px;padding:16px 18px;border:1px solid #8c4a4a;border-radius:14px;
+background:#33191b;color:#ffc9c9;font-size:14px;text-align:left;white-space:pre-wrap}
+.medseal-lock{display:grid;gap:10px;max-width:320px;width:100%}
+.medseal-lock-title{font-weight:800;font-size:17px}
+.medseal-lock-sub{font-size:13px;color:#9aa8c4}
+.medseal-lock input,.medseal-lock button{font:inherit;padding:11px 13px;border-radius:11px;
+border:1px solid #293653;background:#131b2e;color:#edf2ff;outline:none}
+.medseal-lock input:focus{border-color:#8b9cff}
+.medseal-lock button{background:#8b9cff;color:#10162b;font-weight:700;border-color:transparent;cursor:pointer}
 </style>
-</head>
-<body>
-  <div class="box">
-    <div class="icon" aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-        <circle cx="12" cy="12" r="8.5"/>
-        <path d="M9.2 9.2 14.8 14.8M14.8 9.2 9.2 14.8"/>
-      </svg>
-    </div>
-    <h1>Такой страницы нет</h1>
-    <p>Возможно, ссылка устарела или в адресе опечатка. Вернитесь на главную — там два раздела:
-      биохимия и анатомия.</p>
-    <a class="btn" id="home" href="/">← На главную</a>
-    <div class="footer">АУЕ «ШСВ УГМУ»</div>
-  </div>
-  <script>
-    // GitHub Pages отдаёт 404.html из корня репозитория; вычисляем корень сайта,
-    // чтобы ссылка работала и для project-pages (/repo/…), и для user-pages (/).
-    (function () {
-      var seg = location.pathname.split('/').filter(Boolean);
-      var root = seg.length ? '/' + seg[0] + '/' : '/';
-      document.getElementById('home').setAttribute('href', root);
-      var l = document.createElement('link');
-      l.rel = 'icon'; l.type = 'image/svg+xml'; l.href = root + 'favicon.svg';
-      document.head.appendChild(l);
-    })();
-  </script>
-</body>
-</html>
+</head><body>
+<div id="medseal" role="status" aria-live="polite">
+  <div class="medseal-spin"></div>
+  <div class="medseal-title">Страница не найдена — тренажёры «Биохимия и анатомия»</div>
+  <div class="medseal-sub">Расшифровка содержимого…</div>
+</div>
+<noscript><div style="padding:24px;color:#ffc9c9">Для работы тренажёра нужен JavaScript.</div></noscript>
+<script id="medseal-meta" type="application/json">{"id":"4c9d4d1732c97ef158393d5f952d7021","mode":0,"title":"Страница не найдена — тренажёры «Биохимия и анатомия»"}</script>
+<script id="medseal-data" type="application/octet-stream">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</script>
+<script>/* MED-SEAL v1 — загрузчик. Работает автономно, без сети и без внешних скриптов.
+   Читает зашифрованный контейнер, расшифровывает его в памяти браузера
+   и подменяет текущий документ расшифрованным тренажёром. */
+(function () {
+  'use strict';
+
+  var PEPPER = "medseal/v1/pepper/8f3a1c77d2e94b60a5f1";
+  var enc = new TextEncoder();
+  var HEX = [];
+  for (var h = 0; h < 256; h++) HEX[h] = (h < 16 ? '0' : '') + h.toString(16);
+
+  function hex(u8) {
+    var s = '';
+    for (var i = 0; i < u8.length; i++) s += HEX[u8[i]];
+    return s;
+  }
+
+  function b64bytes(str) {
+    var bin = atob(str);
+    var n = bin.length;
+    var out = new Uint8Array(n);
+    for (var i = 0; i < n; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+
+  function fail(msg) {
+    var box = document.getElementById('medseal');
+    if (!box) return;
+    var t = document.createElement('div');
+    t.className = 'medseal-error';
+    t.textContent = 'MEDSEAL-ERROR: ' + msg;
+    box.innerHTML = '';
+    box.appendChild(t);
+    document.documentElement.setAttribute('data-medseal', 'error');
+  }
+
+  function subtle() {
+    if (window.crypto && window.crypto.subtle) return window.crypto.subtle;
+    throw new Error(
+      'браузер запрещает WebCrypto на этом адресе. Откройте файл с диска (file://) или по https.'
+    );
+  }
+
+  async function gunzip(bytes) {
+    if (typeof DecompressionStream === 'undefined') {
+      throw new Error('браузер не поддерживает DecompressionStream. Обновите Chrome / Edge / Firefox / Safari.');
+    }
+    var stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+    return await new Response(stream).text();
+  }
+
+  async function fileKey(buf, id, passphrase) {
+    var salt = buf.slice(5, 21);
+    var keywrap = buf.slice(33, 65);
+    var mode = buf[4];
+
+    if (mode === 1) {
+      if (!passphrase) throw new Error('нужен пароль');
+      var base = await subtle().importKey('raw', enc.encode(passphrase), 'PBKDF2', false, ['deriveBits']);
+      var bits = await subtle().deriveBits(
+        { name: 'PBKDF2', salt: salt, iterations: 600000, hash: 'SHA-256' }, base, 256
+      );
+      return new Uint8Array(bits);
+    }
+
+    var idBytes = enc.encode(id);
+    var pepperBytes = enc.encode(PEPPER);
+    var material = new Uint8Array(salt.length + idBytes.length + pepperBytes.length);
+    material.set(salt, 0);
+    material.set(idBytes, salt.length);
+    material.set(pepperBytes, salt.length + idBytes.length);
+    var mask = new Uint8Array(await subtle().digest('SHA-256', material));
+
+    var key = new Uint8Array(32);
+    for (var i = 0; i < 32; i++) key[i] = keywrap[i] ^ mask[i];
+    return key;
+  }
+
+  async function decrypt(buf, id, passphrase) {
+    var iv = buf.slice(21, 33);
+    var tag = buf.slice(buf.length - 16);
+    var body = buf.slice(65, buf.length - 16);
+    var packed = new Uint8Array(body.length + tag.length);
+    packed.set(body, 0);
+    packed.set(tag, body.length);
+
+    var raw = await fileKey(buf, id, passphrase);
+    var key = await subtle().importKey('raw', raw, 'AES-GCM', false, ['decrypt']);
+
+    var plain;
+    try {
+      plain = await subtle().decrypt(
+        { name: 'AES-GCM', iv: iv, additionalData: enc.encode(id), tagLength: 128 }, key, packed
+      );
+    } catch (e) {
+      throw new Error('не удалось расшифровать: файл повреждён или изменён');
+    }
+    return await gunzip(new Uint8Array(plain));
+  }
+
+  function reveal(html) {
+    document.open();
+    document.write(html);
+    document.close();
+  }
+
+  function ready(fn) {
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', fn, { once: true });
+    } else {
+      fn();
+    }
+  }
+
+  /* Парольный режим: спрашиваем пароль в самом документе, без prompt(). */
+  function askPassword() {
+    return new Promise(function (resolve) {
+      var box = document.getElementById('medseal');
+      if (!box) return resolve('');
+      box.innerHTML =
+        '<form class="medseal-lock"><div class="medseal-lock-title">Файл зашифрован</div>' +
+        '<div class="medseal-lock-sub">Введите пароль, чтобы открыть тренажёр.</div>' +
+        '<input type="password" autocomplete="current-password" placeholder="Пароль" required>' +
+        '<button type="submit">Открыть</button></form>';
+      var form = box.querySelector('form');
+      var input = box.querySelector('input');
+      input.focus();
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        resolve(input.value);
+      });
+    });
+  }
+
+  ready(async function () {
+    try {
+      var metaEl = document.getElementById('medseal-meta');
+      var dataEl = document.getElementById('medseal-data');
+      if (!metaEl || !dataEl) return;
+
+      var meta = JSON.parse(metaEl.textContent);
+      var buf = b64bytes(dataEl.textContent.replace(/\s+/g, ''));
+      var passphrase = meta.mode === 1 ? await askPassword() : '';
+      var html = await decrypt(buf, meta.id, passphrase);
+
+      /* Проверка целостности: расшифрованный текст обязан нести метку сборки. */
+      if (html.indexOf('MEDSEAL-TAG:' + meta.id) === -1) {
+        throw new Error('расшифрованное содержимое не совпадает с меткой файла');
+      }
+
+      reveal(html);
+    } catch (e) {
+      fail(e && e.message ? e.message : String(e));
+    }
+  });
+})();
+</script>
+</body></html>

@@ -1,244 +1,261 @@
 <!doctype html>
-<html lang="ru">
-<head>
+<html lang="ru"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#181b1f">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="author" content="ШСВ / VelickyShut">
+<meta name="generator" content="MED-SEAL v1">
+<title>Биохимия, анатомия и гистология — тренажёры и конспекты</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<title>Биохимия и анатомия — тренажёры и конспекты</title>
-<meta name="description" content="Два раздела курса: биохимия и анатомия человека. Тренажёры с ответами на экзаменационные вопросы, конспект по темам и тестовые задания.">
+<!--
+  © ШСВ / VelickyShut. Все права защищены.
+  Файл запечатан MED-SEAL v1: содержимое зашифровано (AES-256-GCM) и сжато.
+  Исходный код здесь не читается — он расшифровывается только в памяти браузера.
+  id: bfee0f895037930c9a365e1061daaa39 · сборка: 2026-12-12 · sha256: a24c52c67bd87a10ec85bc56842e86e6e6c341586a1b1d9b1c0d3f8a85666bcb
+-->
 <style>
-:root{
-  --bg:#181b1f;
-  --panel:#232830;
-  --panel-hover:#2a323d;
-  --text:#eef3f8;
-  --muted:#a7b2bf;
-  --line:#3c4652;
-  --accent:#9ccbe6;
-  --accent-strong:#6fa8c9;
-  --green:#a6e3c9;
-}
-*{box-sizing:border-box}
-html{min-height:100%;-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{
-  margin:0;
-  min-height:100vh;
-  background:
-    radial-gradient(ellipse at 15% -5%,#2c3a46 0,transparent 46%),
-    radial-gradient(ellipse at 92% 4%,#25323a 0,transparent 42%),
-    var(--bg);
-  color:var(--text);
-  font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
-  -webkit-tap-highlight-color:transparent;
-}
-.wrap{max-width:1080px;margin:0 auto;padding:44px 22px 64px}
-
-/* ---------- шапка ---------- */
-.top{display:flex;align-items:center;gap:15px;margin-bottom:10px}
-.logo{
-  position:relative;width:56px;height:56px;border-radius:17px;flex:0 0 auto;
-  background:linear-gradient(135deg,#a9d4ea,#6f9fbd);display:grid;place-items:center;color:#1a2028;
-}
-.logo svg{width:36px;height:36px;display:block}
-.logo-letter{
-  position:absolute;left:0;right:0;top:50%;transform:translateY(-52%);
-  text-align:center;font-size:13px;font-weight:900;color:#1a2028;
-}
-h1{margin:0;font-size:clamp(24px,4vw,34px);line-height:1.15}
-.subtitle{margin:5px 0 0;color:var(--muted);font-size:14px}
-
-/* ---------- сводка ---------- */
-.summary{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 34px}
-.summary span{
-  padding:7px 12px;border:1px solid var(--line);border-radius:999px;
-  background:#20262d;color:var(--muted);font-size:13px;
-}
-.summary b{color:var(--accent);font-weight:800}
-
-/* ---------- разделы ---------- */
-.section-title{
-  margin:0 0 14px;color:var(--muted);font-size:12px;font-weight:800;
-  letter-spacing:.1em;text-transform:uppercase;
-}
-.sections{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-
-.section-card{
-  position:relative;display:flex;flex-direction:column;
-  padding:26px 26px 22px;border:1px solid var(--line);border-radius:20px;
-  background:rgba(35,40,48,.92);color:var(--text);text-decoration:none;
-  transition:border-color .16s,transform .16s,background .16s,box-shadow .16s;
-}
-.section-card:hover,.section-card:focus-visible{
-  border-color:var(--accent);background:var(--panel-hover);
-  transform:translateY(-3px);box-shadow:0 14px 34px #10141a70;outline:none;
-}
-.sc-icon{
-  width:52px;height:52px;border-radius:15px;border:1px solid #45525f;background:#1c2229;
-  display:grid;place-items:center;color:var(--accent);margin-bottom:16px;
-}
-.sc-icon svg{width:28px;height:28px;display:block}
-.section-card:hover .sc-icon{border-color:#5f8aa3;color:#c4e2f2}
-
-.section-card h2{margin:0 0 10px;font-size:23px;line-height:1.22;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
-.section-card p{margin:0 0 14px;color:var(--muted);font-size:14.5px;line-height:1.62}
-.sc-list{margin:0 0 16px;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
-.sc-list li{
-  color:#cfd9e4;font-size:13.5px;line-height:1.45;padding-left:16px;position:relative;
-}
-.sc-list li::before{
-  content:"";position:absolute;left:2px;top:.55em;width:5px;height:5px;border-radius:50%;
-  background:#5f8aa3;
-}
-.meta{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}
-.meta i{
-  font-style:normal;padding:4px 10px;border-radius:999px;
-  background:#20262d;border:1px solid #39434f;color:#cfd9e4;font-size:12.5px;
-}
-.meta i b{color:#eef3f8;font-weight:800}
-
-.open{
-  align-self:flex-start;display:inline-flex;align-items:center;gap:8px;margin-top:18px;
-  color:var(--accent);font-weight:800;font-size:14px;
-}
-.open .arrow{transition:transform .16s}
-.section-card:hover .open .arrow{transform:translateX(5px)}
-
-/* ---------- режимы ---------- */
-.modes{margin-top:32px;display:grid;gap:12px;grid-template-columns:repeat(3,minmax(0,1fr))}
-.mode{padding:16px 18px;border:1px solid #39434f;border-radius:14px;background:#1e242b}
-.mode b{display:block;color:#dceaf3;font-size:14.5px;margin-bottom:5px}
-.mode span{display:block;color:var(--muted);font-size:13px;line-height:1.55}
-
-/* ---------- заметка ---------- */
-.note{
-  margin-top:22px;padding:16px 18px;border:1px solid #3a4a45;border-radius:14px;
-  background:#1d2622;color:#cfe0d8;font-size:13.8px;line-height:1.65;
-}
-.note b{color:var(--green)}
-
-.footer{margin-top:34px;color:#7f8b98;font-size:12px;text-align:center;line-height:1.7}
-
-@media(max-width:820px){
-  .sections{grid-template-columns:1fr}
-  .modes{grid-template-columns:1fr}
-}
-@media(max-width:600px){
-  .wrap{padding:26px 14px 40px}
-  .top{align-items:flex-start}
-  .logo{width:46px;height:46px;border-radius:14px}
-  .logo svg{width:28px;height:28px}
-  .summary{margin:16px 0 24px}
-  .summary span{font-size:12.5px;padding:6px 10px}
-  .section-card{padding:20px}
-  .section-card h2{font-size:20px}
-}
+:root{color-scheme:dark}
+html,body{margin:0;height:100%}
+body{background:radial-gradient(ellipse at 20% 0%,#1a2850 0,transparent 42%),#0b1020;
+color:#edf2ff;font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+display:grid;place-items:center}
+#medseal{display:grid;place-items:center;gap:14px;padding:24px;text-align:center;min-height:100%}
+.medseal-spin{width:34px;height:34px;border-radius:50%;border:3px solid #293653;border-top-color:#8b9cff;
+animation:medseal-spin .8s linear infinite}
+@keyframes medseal-spin{to{transform:rotate(360deg)}}
+.medseal-title{font-weight:700;font-size:15px;color:#9aa8c4;letter-spacing:.02em}
+.medseal-sub{font-size:12px;color:#71809f;max-width:420px}
+.medseal-error{max-width:560px;padding:16px 18px;border:1px solid #8c4a4a;border-radius:14px;
+background:#33191b;color:#ffc9c9;font-size:14px;text-align:left;white-space:pre-wrap}
+.medseal-lock{display:grid;gap:10px;max-width:320px;width:100%}
+.medseal-lock-title{font-weight:800;font-size:17px}
+.medseal-lock-sub{font-size:13px;color:#9aa8c4}
+.medseal-lock input,.medseal-lock button{font:inherit;padding:11px 13px;border-radius:11px;
+border:1px solid #293653;background:#131b2e;color:#edf2ff;outline:none}
+.medseal-lock input:focus{border-color:#8b9cff}
+.medseal-lock button{background:#8b9cff;color:#10162b;font-weight:700;border-color:transparent;cursor:pointer}
 </style>
-</head>
-<body>
-<div class="wrap">
-  <header class="top">
-    <div class="logo" aria-hidden="true">
-      <svg viewBox="0 0 24 24" width="36px" height="36px" aria-hidden="true" focusable="false" fill="none" stroke="#1a2028" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.6C10.4 5.3 7.8 4.9 5.2 5.2v11.3c2.6-.3 5.2.1 6.8 1.4"/><path d="M12 6.6c1.6-1.3 4.2-1.7 6.8-1.4v11.3c-2.6-.3-5.2.1-6.8 1.4"/><path d="M8 8.6h2.4M8 11.4h2.4M13.6 8.6H16M13.6 11.4H16"/></svg>
-    </div>
-    <div>
-      <h1>Биохимия и анатомия</h1>
-      <p class="subtitle">Тренажёры, конспекты и тесты · два раздела курса</p>
-    </div>
-  </header>
-
-  <div class="summary">
-    <span><b>2</b> раздела</span>
-    <span><b>6</b> тренажёров</span>
-    <span><b>506</b> вопросов с ответами</span>
-    <span><b>1576</b> тестовых заданий</span>
-    <span><b>61</b> тема конспекта</span>
-    <span>Прогресс сохраняется в браузере</span>
-  </div>
-
-  <main>
-    <h2 class="section-title">Разделы</h2>
-    <div class="sections">
-
-      <a class="section-card" href="biochem/index.html">
-        <span class="sc-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M9.2 3h5.6M10.4 3v5.1L6.3 16.6A3.2 3.2 0 0 0 9.2 21h5.6a3.2 3.2 0 0 0 2.9-4.4L13.6 8.1V3"/>
-            <path d="M7.6 14.4h8.8"/>
-            <path d="M10.2 17.2h1.2M13.4 16.2h1.1"/>
-          </svg>
-        </span>
-        <h2>Биохимия</h2>
-        <p>Общий курс и электив для педиатрического факультета: обмен веществ, ферменты, витамины, углеводы, липиды, гормоны, биохимия детского возраста.</p>
-        <ul class="sc-list">
-          <li>Биохимия / Углеводы — 37 вопросов, 13 тем</li>
-          <li>Биохимия / Липиды — 55 вопросов, 25 схем</li>
-          <li>Биохимия детского возраста — 315 заданий, 11 тем</li>
-        </ul>
-        <div class="meta">
-          <i><b>3</b> тренажёра</i>
-          <i><b>407</b> вопросов</i>
-          <i><b>1042</b> задания</i>
-          <i><b>37</b> тем</i>
-        </div>
-        <span class="open">Открыть раздел <span class="arrow">→</span></span>
-      </a>
-
-      <a class="section-card" href="anatomy/index.html">
-        <span class="sc-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="4.9" r="2.3"/>
-            <path d="M12 7.4v6.2"/>
-            <path d="M8.2 9.6h7.6"/>
-            <path d="M12 13.6 9.3 20.8M12 13.6l2.7 7.2"/>
-          </svg>
-        </span>
-        <h2>Анатомия</h2>
-        <p>Три раздела курса анатомии человека: опорно-двигательный аппарат, внутренние органы с сердцем и лимфой, нервная система и органы чувств.</p>
-        <ul class="sc-list">
-          <li>Раздел 1 — опорно-двигательный аппарат</li>
-          <li>Раздел 2 — спланхнология, ССС, лимфа</li>
-          <li>Раздел 3 — нервная система и органы чувств</li>
-        </ul>
-        <div class="meta">
-          <i><b>3</b> тренажёра</i>
-          <i><b>99</b> вопросов</i>
-          <i><b>534</b> задания</i>
-          <i><b>24</b> темы</i>
-        </div>
-        <span class="open">Открыть раздел <span class="arrow">→</span></span>
-      </a>
-
-    </div>
-
-    <div class="modes">
-      <div class="mode">
-        <b>Конспект</b>
-        <span>Краткая теория по темам с поиском, кнопками-ярлыками и списком экзаменационных вопросов. Печатается в PDF целиком.</span>
-      </div>
-      <div class="mode">
-        <b>Вопросы</b>
-        <span>Полные ответы на билеты: разделы, списки, карточки определений и сводная таблица для повторения.</span>
-      </div>
-      <div class="mode">
-        <b>Тест</b>
-        <span>Задания с одним или несколькими верными вариантами. После проверки — пояснение и подсказки для запоминания.</span>
-      </div>
-    </div>
-
-    <div class="note">
-      <b>Как пользоваться.</b> Выберите раздел, затем нужный тренажёр — всё работает без интернета, прямо из файла.
-      Внутри сначала открывается «Конспект»: теория по темам, поиск и переход к любому вопросу. Дальше — «Вопросы»
-      с экзаменационными билетами и «Тест»: выберите вариант и нажмите «Проверить ответ» — верные варианты подсветятся,
-      а ниже появится разбор. Ошибки попадают в «Только повторение», прогресс хранится в браузере на этом устройстве
-      отдельно для каждого тренажёра, а кнопка «Сбросить прогресс» возвращает всё к началу.
-    </div>
-  </main>
-
-  <footer class="footer">
-    Биохимия · Анатомия · ответы к экзаменационным вопросам<br>
-    <strong>АУЕ «ШСВ УГМУ»</strong>
-  </footer>
+</head><body>
+<div id="medseal" role="status" aria-live="polite">
+  <div class="medseal-spin"></div>
+  <div class="medseal-title">Биохимия, анатомия и гистология — тренажёры и конспекты</div>
+  <div class="medseal-sub">Расшифровка содержимого…</div>
 </div>
-</body>
-</html>
+<noscript><div style="padding:24px;color:#ffc9c9">Для работы тренажёра нужен JavaScript.</div></noscript>
+<script id="medseal-meta" type="application/json">{"id":"bfee0f895037930c9a365e1061daaa39","mode":0,"title":"Биохимия, анатомия и гистология — тренажёры и конспекты"}</script>
+<script id="medseal-data" type="application/octet-stream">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
+jqMhAr+UNABIBmCsT75oGg==</script>
+<script>/* MED-SEAL v1 — загрузчик. Работает автономно, без сети и без внешних скриптов.
+   Читает зашифрованный контейнер, расшифровывает его в памяти браузера
+   и подменяет текущий документ расшифрованным тренажёром. */
+(function () {
+  'use strict';
+
+  var PEPPER = "medseal/v1/pepper/8f3a1c77d2e94b60a5f1";
+  var enc = new TextEncoder();
+  var HEX = [];
+  for (var h = 0; h < 256; h++) HEX[h] = (h < 16 ? '0' : '') + h.toString(16);
+
+  function hex(u8) {
+    var s = '';
+    for (var i = 0; i < u8.length; i++) s += HEX[u8[i]];
+    return s;
+  }
+
+  function b64bytes(str) {
+    var bin = atob(str);
+    var n = bin.length;
+    var out = new Uint8Array(n);
+    for (var i = 0; i < n; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+
+  function fail(msg) {
+    var box = document.getElementById('medseal');
+    if (!box) return;
+    var t = document.createElement('div');
+    t.className = 'medseal-error';
+    t.textContent = 'MEDSEAL-ERROR: ' + msg;
+    box.innerHTML = '';
+    box.appendChild(t);
+    document.documentElement.setAttribute('data-medseal', 'error');
+  }
+
+  function subtle() {
+    if (window.crypto && window.crypto.subtle) return window.crypto.subtle;
+    throw new Error(
+      'браузер запрещает WebCrypto на этом адресе. Откройте файл с диска (file://) или по https.'
+    );
+  }
+
+  async function gunzip(bytes) {
+    if (typeof DecompressionStream === 'undefined') {
+      throw new Error('браузер не поддерживает DecompressionStream. Обновите Chrome / Edge / Firefox / Safari.');
+    }
+    var stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+    return await new Response(stream).text();
+  }
+
+  async function fileKey(buf, id, passphrase) {
+    var salt = buf.slice(5, 21);
+    var keywrap = buf.slice(33, 65);
+    var mode = buf[4];
+
+    if (mode === 1) {
+      if (!passphrase) throw new Error('нужен пароль');
+      var base = await subtle().importKey('raw', enc.encode(passphrase), 'PBKDF2', false, ['deriveBits']);
+      var bits = await subtle().deriveBits(
+        { name: 'PBKDF2', salt: salt, iterations: 600000, hash: 'SHA-256' }, base, 256
+      );
+      return new Uint8Array(bits);
+    }
+
+    var idBytes = enc.encode(id);
+    var pepperBytes = enc.encode(PEPPER);
+    var material = new Uint8Array(salt.length + idBytes.length + pepperBytes.length);
+    material.set(salt, 0);
+    material.set(idBytes, salt.length);
+    material.set(pepperBytes, salt.length + idBytes.length);
+    var mask = new Uint8Array(await subtle().digest('SHA-256', material));
+
+    var key = new Uint8Array(32);
+    for (var i = 0; i < 32; i++) key[i] = keywrap[i] ^ mask[i];
+    return key;
+  }
+
+  async function decrypt(buf, id, passphrase) {
+    var iv = buf.slice(21, 33);
+    var tag = buf.slice(buf.length - 16);
+    var body = buf.slice(65, buf.length - 16);
+    var packed = new Uint8Array(body.length + tag.length);
+    packed.set(body, 0);
+    packed.set(tag, body.length);
+
+    var raw = await fileKey(buf, id, passphrase);
+    var key = await subtle().importKey('raw', raw, 'AES-GCM', false, ['decrypt']);
+
+    var plain;
+    try {
+      plain = await subtle().decrypt(
+        { name: 'AES-GCM', iv: iv, additionalData: enc.encode(id), tagLength: 128 }, key, packed
+      );
+    } catch (e) {
+      throw new Error('не удалось расшифровать: файл повреждён или изменён');
+    }
+    return await gunzip(new Uint8Array(plain));
+  }
+
+  function reveal(html) {
+    document.open();
+    document.write(html);
+    document.close();
+  }
+
+  function ready(fn) {
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', fn, { once: true });
+    } else {
+      fn();
+    }
+  }
+
+  /* Парольный режим: спрашиваем пароль в самом документе, без prompt(). */
+  function askPassword() {
+    return new Promise(function (resolve) {
+      var box = document.getElementById('medseal');
+      if (!box) return resolve('');
+      box.innerHTML =
+        '<form class="medseal-lock"><div class="medseal-lock-title">Файл зашифрован</div>' +
+        '<div class="medseal-lock-sub">Введите пароль, чтобы открыть тренажёр.</div>' +
+        '<input type="password" autocomplete="current-password" placeholder="Пароль" required>' +
+        '<button type="submit">Открыть</button></form>';
+      var form = box.querySelector('form');
+      var input = box.querySelector('input');
+      input.focus();
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        resolve(input.value);
+      });
+    });
+  }
+
+  ready(async function () {
+    try {
+      var metaEl = document.getElementById('medseal-meta');
+      var dataEl = document.getElementById('medseal-data');
+      if (!metaEl || !dataEl) return;
+
+      var meta = JSON.parse(metaEl.textContent);
+      var buf = b64bytes(dataEl.textContent.replace(/\s+/g, ''));
+      var passphrase = meta.mode === 1 ? await askPassword() : '';
+      var html = await decrypt(buf, meta.id, passphrase);
+
+      /* Проверка целостности: расшифрованный текст обязан нести метку сборки. */
+      if (html.indexOf('MEDSEAL-TAG:' + meta.id) === -1) {
+        throw new Error('расшифрованное содержимое не совпадает с меткой файла');
+      }
+
+      reveal(html);
+    } catch (e) {
+      fail(e && e.message ? e.message : String(e));
+    }
+  });
+})();
+</script>
+</body></html>
