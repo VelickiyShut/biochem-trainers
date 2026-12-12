@@ -1,0 +1,152 @@
+{
+  "format": "medseal/1",
+  "author": "ШСВ / VelickyShut",
+  "createdAt": "2026-12-12T18:20:35.005Z",
+  "mode": "public",
+  "algorithm": {
+    "content": "AES-256-GCM",
+    "compression": "gzip",
+    "kdf": "HKDF-SHA256",
+    "signature": "Ed25519"
+  },
+  "publicKey": "ps/6cVLkqghzb9MJul02BW57zc5G6G+B1/xd6CycmQw=",
+  "note": "Подпись покрывает author, createdAt, путь и SHA-256 расшифрованного содержимого.",
+  "files": [
+    {
+      "path": "404.html",
+      "id": "4c9d4d1732c97ef158393d5f952d7021",
+      "sha256": "2702f5bb9e2b1efcd14e04af39ef88f0d6e50f68079fedb51db3682686c87e2b",
+      "sealedSha256": "d6d219aa5bf7230eafddb657895aceb5c77246ac95e962d5b8c4fd4f42950d31",
+      "sealedBytes": 11964,
+      "signature": "o1iUuWO8RKGOcaRFr8CLZqrC+TJfXnpjBmAI3NpxK5GisnTCfa8P0RjkLXMR1+ODi9PGvkE2fUponzgXjEYWBg=="
+    },
+    {
+      "path": "anatomy/index.html",
+      "id": "4295c2801a3a938a68379c1bdea868a8",
+      "sha256": "e67e9f8bba9007b1b6df58209950c15103026504c4221c3660b35e05ffa51fbc",
+      "sealedSha256": "ad9da2499a254fa92fa5c9cd0b5fd2315ac92f47a11dc5dcabee9e44311dc70b",
+      "sealedBytes": 17088,
+      "signature": "Cs2E72JWMxvzpfJSvStD3OSEGgsTiythVAX/LCB6wE+UALBpGnX1XbvIKkYKEnibE0BaJzKKWNdpi94QvsReDg=="
+    },
+    {
+      "path": "anatomy/Анатомия_Нервная_система_Органы_чувств_FV1.0.html",
+      "id": "22732b327bdf1564317dae4d6b972cd9",
+      "sha256": "98ee8db7e6a2514f9d67d8f3c0f0e16ced40350d0184bd917fa09d1ab34e685b",
+      "sealedSha256": "3c259437288ce3e2585e5bd375693c6468f48192a0841e2e191270e288a93ab4",
+      "sealedBytes": 342530,
+      "signature": "Ex/WlpyXZvwfSx2tROC2EeCKssT12bCNrvFiW0T2V0H28GWfO5YFR2trGiskj/lZKeghMficXCumW1NTbNLICw=="
+    },
+    {
+      "path": "anatomy/Анатомия_ОДА_FV1.0.html",
+      "id": "bfc81afaaa46970cd8ef5eae2055fef0",
+      "sha256": "f20d3591123bf94a7b76fc0169ec34454c1cbb415b2dd752bf42c3d2207c7522",
+      "sealedSha256": "20e29aabbc2e221247e462eb092f82c668fcbd2afa2384b36c674c62d4b48446",
+      "sealedBytes": 298482,
+      "signature": "I7FIu9kkTmgx+Y10rniqvfGumxl2mIfJ7vyX0RwIUwkQLb27/UHbaebMV4ni7Pqah1T5lWN9Wff+NRtSahSVCQ=="
+    },
+    {
+      "path": "anatomy/Анатомия_Спланхнология_ССС_Лимфа_FV1.0.html",
+      "id": "53c39af22252893132536d804833ef4a",
+      "sha256": "720160cac2047d0933b42c007a1901638aa1c9b1e0aab059690281a9b5c12afe",
+      "sealedSha256": "085cb903fb341b5863de59ce51b527ea2f75c2b2aeb26a6467cbb3d9ecc677e3",
+      "sealedBytes": 400963,
+      "signature": "Jf8moXF6pYvY/0gdEDyYWLXHbW/cSFJy40ydX7YC349eVZX1BznQxiMGQiK0+nGqvjSE6YEjQGiXeuxtGdETCw=="
+    },
+    {
+      "path": "biochem/index.html",
+      "id": "e448b6b9b03d37fc2aed985273d668a9",
+      "sha256": "459aa6a391c9eefa547f48865245f6ffae55d043a9d1a0bce2bd1852ea63cd0c",
+      "sealedSha256": "15f5b34f6545fa865c89b6feb00a079b0c5bc238eb7387b8a1913248db367ff8",
+      "sealedBytes": 14410,
+      "signature": "WpoGb3Evbi6IEjnkVfXxjjOl2HjuE4H5GIyseV8hF8C5xNIdXneMXfvBDPm8la5QsjuSp5iScrlCdyNZfsm7Dg=="
+    },
+    {
+      "path": "biochem/Готовые/Биохимия_ДетскийВозраст_FV1.30.html",
+      "id": "934997c11276453e53d554d6f616e6ff",
+      "sha256": "e2c1b784704f79ee357057d3e3ca5024b9174ec34ee249d4b35e3238d57cd7bd",
+      "sealedSha256": "6f4ffc1c1c0dffc8523b37a4e6123a0fb86aa1e840e5e440775de31cf2c8011e",
+      "sealedBytes": 312136,
+      "signature": "FDYh4BxPeJ4F51/Q+Nc1v0No+1hAzKzoFBtYflG/Av7++34uSls5vsB48qgcTeeZNYIKqHP/KZb7CBYPV+j7BA=="
+    },
+    {
+      "path": "biochem/Готовые/Биохимия_Липиды_FV1.30.html",
+      "id": "683fc6bc676a6e78938b8b49449e2462",
+      "sha256": "b39ca7b6d144d577b911f31ce369a820aa6b5afe63ed6e950f011fb6bb76bea7",
+      "sealedSha256": "216b6118192511c9d6aa472d7fe751aa29d80fd336e3596ff932ccb19d9ad23c",
+      "sealedBytes": 226532,
+      "signature": "CY7mdjbgmK/NK4Q7jUHBgGKkGMpb+VJMV8Y7u0SoAp02W6w2dOfr2setTK2otHgkxUUc0XI+szAryNOONvawAQ=="
+    },
+    {
+      "path": "biochem/Готовые/Биохимия_Углеводы_FV1.30.html",
+      "id": "126fcfe1c2507ad0ec30e76faec8dde8",
+      "sha256": "7638d4adbc0c6866734cf205d75cf408c1252122a1abd42b16c3411e22f17ed2",
+      "sealedSha256": "64e3c70c5dd50b705553357cca540e776e8ecb5d04f3fe8f8085e6da02e1354e",
+      "sealedBytes": 282890,
+      "signature": "ECYU+0NhlZElkD/mNzoF0oEUBlNgqOuiAprnWdpqAxZnAbxq3kjV85T6RoKphkUum/XImJGN9b11xyTbyR6WBA=="
+    },
+    {
+      "path": "histology/index.html",
+      "id": "9190bb4528f532cf0d26ead57eb0ec7e",
+      "sha256": "d61048bd82875f15d81717f223945d8eeba07cdaf7fb37e24555856e4671ba38",
+      "sealedSha256": "074cb1d16dca06835718222b3e443dc9ce9afdf67cec6d89c734d50db6fe7dd8",
+      "sealedBytes": 18624,
+      "signature": "YEedI6DrCZV4iQAVdE6l6nofYoYnpfeKJe9tfoPHLv46yzVvXtuSEF4qeK3I9MN6QdiTt7jbHCv2zeFju27LBw=="
+    },
+    {
+      "path": "histology/Гистология_Кроветворение_Эндокринная_FV1.0.html",
+      "id": "8fb8070202337b78e584624d1fe8bbc9",
+      "sha256": "45d1b6c82a2ba96bafd8fec5d9528c035be84128c6a37b510159e234e9dbf8b5",
+      "sealedSha256": "9afd42af52c3bfd023bbb83df88e4db955f477b3ce7e8a4bf950bebdbd075dc2",
+      "sealedBytes": 156098,
+      "signature": "qGBJC9P+/lwtrZPwC9jwRbTtrvO+r3q5dCouoI+UqQDvv1fsBHFiOu8tAJcBxp4pWJk27ydpNczxs8+5BhCyDg=="
+    },
+    {
+      "path": "histology/Гистология_Кровь_Соединительные_Мышечные_Нервная_FV1.0.html",
+      "id": "644bf331e72d3c7338dbeb02d139be36",
+      "sha256": "daffa54115b45ee3bfa12e017d62fd95445f6ef1b06af6ef1fc9164ad885bee6",
+      "sealedSha256": "1708ab960f277ab6fa9e30dfc4b0dd88d50904edb63d3398e9bfc4cf79ed6e66",
+      "sealedBytes": 230158,
+      "signature": "vVxwasYMM6PcC1FS4syB6/ilUTRleMoYFWB6yMOHXOs485ym2qF7OZq+gFOLtMWRfc6c/gBJe9y4JAN/AK+6Bg=="
+    },
+    {
+      "path": "histology/Гистология_Мочеполовая_Эмбриология_Методы_FV1.0.html",
+      "id": "76fd5ce3d1029ff8ca28a91ef8c23d4c",
+      "sha256": "b2714f15f091db3d0b3a86fba0472e9ade34b81a63d085dcc38c86c1ab91df09",
+      "sealedSha256": "a919739d8971ac2ec028640d008ac927fa88d7e61be2321c77aeb54ffe512c87",
+      "sealedBytes": 251735,
+      "signature": "wnnKKOCPS6n6tLGSfgQaCbUeqRx+Cj0wz9tFs/GAJ9Jfbrv2QLyHN8yP8H9/74yhHkMxbdrDWTNQHouQRLQFCQ=="
+    },
+    {
+      "path": "histology/Гистология_Нервная_система_ССС_Органы_чувств_FV1.0.html",
+      "id": "7a750fef4919f36a23451e25e6c33615",
+      "sha256": "fb6f09dcecceafe845bcd765be9aa08360722759b0af39c30cd1a57df93b9c2c",
+      "sealedSha256": "82ec8051cdac62689562dc5c31f18783d3a2a3d6350f3ee4c3b6b9c013f1b7a9",
+      "sealedBytes": 179687,
+      "signature": "871aGx4utKVskjH+aUd8KvfEyLyltjlpGJ/qwATVh40FUm5CmfuW7ERgpcgo6IOMu1MaSi/szbCzXUsHHStSAQ=="
+    },
+    {
+      "path": "histology/Гистология_Пищеварительная_Дыхательная_Кожа_FV1.0.html",
+      "id": "0668b555dbe86ffc95688bc5909b2285",
+      "sha256": "ecabd292b035c1475345ba08a5d3a0a025f7d9757b31df2a798ff8abd0aae27b",
+      "sealedSha256": "881c9301bb9af49607c352778d578103d7b772b82522a2efb12dc3b11265fb45",
+      "sealedBytes": 183055,
+      "signature": "c66QfM2nsbSLE7P5ghGMdVsXdEtLS4O5ddwG1q5WPod8176RRhPVwPQ8oZovCF/v0Nv2bipy+W5hmO7CcXa8CQ=="
+    },
+    {
+      "path": "histology/Гистология_Цитология_Эпителии_FV1.0.html",
+      "id": "e7330cf1ff8bbfaa0289d214d5369877",
+      "sha256": "23529a15fdcd3995aa880e9ac194f01b9c7f5139910a66a3ee3ee60d0b3277a6",
+      "sealedSha256": "fcdd963ddff3fa8678b454b133601fd0d8c5cd394b523d6dfaddba3f77d2c216",
+      "sealedBytes": 186180,
+      "signature": "Zh6NBsBKY5LHZeMiAEaDBGk6o6/ElcSyg6551E/ud/f6Ue4VabumD3s+/AMgC3eZiqn0Cn+BlebxRyPv0xdhBw=="
+    },
+    {
+      "path": "index.html",
+      "id": "bfee0f895037930c9a365e1061daaa39",
+      "sha256": "a24c52c67bd87a10ec85bc56842e86e6e6c341586a1b1d9b1c0d3f8a85666bcb",
+      "sealedSha256": "99c9cd6e4bfd97421e5fb3bc189fca75f05ee1a768c8badc4c11466e13bd02d2",
+      "sealedBytes": 15749,
+      "signature": "mhdpJdagvruwI1SoMEJTu/tTKmUE+u8jqaVdCiKVCWtoCtuETjE2MvtFXdR+j2a6xKk6x7QWa8hpsA78iBI5Dw=="
+    }
+  ]
+}
